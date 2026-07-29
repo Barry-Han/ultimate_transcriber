@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+python-multipart
+librosa
+soundfile
+setuptools<81
+basic-pitch
+PyGuitarPro
+scikit-learn
+joblib
+pytest
+pytest-asyncio
